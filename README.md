@@ -11,7 +11,7 @@ The application uses the **K-Means Clustering** algorithm to classify customers 
 - Spending Score (1–100)
 
 Users can enter customer information through a simple Streamlit interface and instantly view the predicted customer segment.
-
+https://customer-segmentation-nxmcwwr4bnekmgarxphu2c.streamlit.app/
 ---
 
 ## 🚀 Features
